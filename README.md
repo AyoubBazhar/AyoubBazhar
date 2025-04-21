@@ -14,17 +14,16 @@
 </h3>
 <!-- CUSTOM CODE ANIMATION -->
 <!-- Custom JavaScript Code Block Styled Like Apple IDE -->
+<!-- Apple-style JavaScript Code Block (fully rendered, no code tags) -->
 <div align="center">
   <div style="background-color: #1e1e1e; color: #d4d4d4; border-radius: 10px; padding: 20px; width: 80%; max-width: 800px; font-family: 'Fira Code', monospace; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
     
-    <!-- Top bar with macOS-style traffic lights -->
     <div style="display: flex; gap: 8px; margin-bottom: 10px;">
       <span style="height: 12px; width: 12px; background-color: #ff5f56; border-radius: 50%; display: inline-block;"></span>
       <span style="height: 12px; width: 12px; background-color: #ffbd2e; border-radius: 50%; display: inline-block;"></span>
       <span style="height: 12px; width: 12px; background-color: #27c93f; border-radius: 50%; display: inline-block;"></span>
     </div>
 
-    <!-- The actual code -->
     <pre style="text-align: left; font-size: 15px; overflow-x: auto; margin: 0;">
 <span style="color:#569cd6;">while</span> (<span style="color:#9cdcfe;">!success</span>) {
   <span style="color:#dcdcaa;">codeDreams</span>();
