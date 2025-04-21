@@ -9,18 +9,23 @@
 
 
 <!-- QUOTE -->
-<p align="center">
-  <i>"The only way to do great work is to love what you do." — Steve Jobs</i>
-</p>
+<h2 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=1500&color=F75C2E&center=true&vCenter=true&width=900&lines=The+only+way+to+do+great+work+is+to+love+what+you+do.+++%E2%80%94+Steve+Jobs" alt="Steve Jobs Quote" />
+</h2>
 <!-- CUSTOM CODE ANIMATION -->
 <div align="center">
-javascriptwhile (!success) {
-  codeDreams();
-  buildProjects();
-  learnNewSkills();
-  drinkCoffee();
-  // No giving up!
+
+  <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" width="60%" alt="coding gif">
+
+  <pre style="background-color:#1e1e1e; color:#d4d4d4; text-align: left; padding: 20px; margin-top: 20px; border-radius: 10px; width: 70%; font-size: 16px; font-family: 'Fira Code', monospace; overflow-x: auto; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">
+<span style="color:#569cd6;">while</span> (<span style="color:#9cdcfe;">!success</span>) {
+  <span style="color:#dcdcaa;">codeDreams</span>();
+  <span style="color:#dcdcaa;">buildProjects</span>();
+  <span style="color:#dcdcaa;">learnNewSkills</span>();
+  <span style="color:#dcdcaa;">drinkCoffee</span>();
+  <span style="color:#6a9955;">// No giving up!</span>
 }
+  </pre>
 </div>
 
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
