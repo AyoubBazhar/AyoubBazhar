@@ -27,15 +27,16 @@
 <!-- Centered Social Icons -->
 <p align="center">
   <a href="mailto:your.email@example.com" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" alt="Email" width="32" height="32" style="margin: 0 10px;" />
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" alt="Email" width="26" style="margin: 0 12px;" />
   </a>
   <a href="https://www.linkedin.com/in/ayoub-bazhar-0097a624a/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" width="32" height="32" style="margin: 0 10px;" />
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" width="26" style="margin: 0 12px;" />
   </a>
   <a href="https://yourportfolio.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/aboutdotme.svg" alt="Portfolio" width="32" height="32" style="margin: 0 10px;" />
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/aboutdotme.svg" alt="Portfolio" width="26" style="margin: 0 12px;" />
   </a>
 </p>
+
 
 <!-- Animated divider -->
 <p align="center">
