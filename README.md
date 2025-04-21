@@ -25,12 +25,6 @@ javascriptwhile (!success) {
 
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
 
-
-<!-- Cool animated banner -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/welcome.png" style="max-width: 100%;" alt="Welcome banner" />
-</p>
-
 <!-- Animated social media badges -->
 <p align="center">
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
