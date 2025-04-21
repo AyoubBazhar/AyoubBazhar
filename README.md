@@ -13,28 +13,12 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=FF6F61&center=true&vCenter=true&repeat=true&width=700&lines=“The+only+way+to+do+great+work+is+to+love+what+you+do.”+—+Steve+Jobs" alt="Steve Jobs Quote" />
 </h3>
 <!-- CUSTOM CODE ANIMATION -->
-<!-- Custom JavaScript Code Block Styled Like Apple IDE -->
-<!-- Apple-style JavaScript Code Block (fully rendered, no code tags) -->
+<!-- Apple-style JS code image instead of text -->
 <div align="center">
-  <div style="background-color: #1e1e1e; color: #d4d4d4; border-radius: 10px; padding: 20px; width: 80%; max-width: 800px; font-family: 'Fira Code', monospace; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
-    
-    <div style="display: flex; gap: 8px; margin-bottom: 10px;">
-      <span style="height: 12px; width: 12px; background-color: #ff5f56; border-radius: 50%; display: inline-block;"></span>
-      <span style="height: 12px; width: 12px; background-color: #ffbd2e; border-radius: 50%; display: inline-block;"></span>
-      <span style="height: 12px; width: 12px; background-color: #27c93f; border-radius: 50%; display: inline-block;"></span>
-    </div>
+ <img src="https://github.com/AyoubBazhar/AyoubBazhar/Snippet.png?raw=true" alt="Life Loop Code" width="600" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
 
-    <pre style="text-align: left; font-size: 15px; overflow-x: auto; margin: 0;">
-<span style="color:#569cd6;">while</span> (<span style="color:#9cdcfe;">!success</span>) {
-  <span style="color:#dcdcaa;">codeDreams</span>();
-  <span style="color:#dcdcaa;">buildProjects</span>();
-  <span style="color:#dcdcaa;">learnNewSkills</span>();
-  <span style="color:#dcdcaa;">drinkCoffee</span>();
-  <span style="color:#6a9955;">// No giving up!</span>
-}
-    </pre>
-  </div>
 </div>
+
 
 
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
