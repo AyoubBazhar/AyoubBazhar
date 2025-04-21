@@ -147,12 +147,12 @@
 
 <!-- Animated GitHub stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical&count_private=true&hide=issues" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AyoubBazhar&show_icons=true&theme=radical&count_private=true&hide=issues" alt="GitHub Stats" />
 </p>
 
 <!-- Cool activity graph with animation -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=react-dark" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyoubBazhar&theme=react-dark" alt="Contribution Graph" />
 </p>
 
 <!-- Animated streak stats -->
