@@ -24,13 +24,7 @@ javascriptwhile (!success) {
 </div>
 
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Hi+there!+👋;I'm+BAZHAR+Ayoub;Welcome+to+my+GitHub!" alt="Typing SVG" />
-</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=27A4F7&center=true&vCenter=true&width=435&lines=Full+Stack+Engineer;Computer+Science+Student;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
-</p>
 
 <!-- Cool animated banner -->
 <p align="center">
