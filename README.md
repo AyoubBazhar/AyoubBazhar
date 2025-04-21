@@ -14,10 +14,11 @@
 </h3>
 <!-- CUSTOM CODE ANIMATION -->
 <!-- Apple-style JS code image instead of text -->
+<!-- HTML version -->
 <div align="center">
- <img src="https://github.com/AyoubBazhar/AyoubBazhar/Snippet.png?raw=true" alt="Life Loop Code" width="600" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
-
+  <img src="Snippet.png" alt="JavaScript Life Loop" width="600" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
 </div>
+
 
 
 
