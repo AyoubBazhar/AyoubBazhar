@@ -13,20 +13,26 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=FF6F61&center=true&vCenter=true&repeat=true&width=700&lines=“The+only+way+to+do+great+work+is+to+love+what+you+do.”+—+Steve+Jobs" alt="Steve Jobs Quote" />
 </h3>
 <!-- CUSTOM CODE ANIMATION -->
-<div align="center">
-
+div align="center">
   <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" width="60%" alt="coding gif">
-
-  <pre style="background-color:#1e1e1e; color:#d4d4d4; text-align: left; padding: 20px; margin-top: 20px; border-radius: 10px; width: 70%; font-size: 16px; font-family: 'Fira Code', monospace; overflow-x: auto; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">
-<span style="color:#569cd6;">while</span> (<span style="color:#9cdcfe;">!success</span>) {
-  <span style="color:#dcdcaa;">codeDreams</span>();
-  <span style="color:#dcdcaa;">buildProjects</span>();
-  <span style="color:#dcdcaa;">learnNewSkills</span>();
-  <span style="color:#dcdcaa;">drinkCoffee</span>();
-  <span style="color:#6a9955;">// No giving up!</span>
+  <div style="background-color: #292A36; border-radius: 10px; width: 70%; margin: 20px auto; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">
+    <!-- Window controls simulation (purely visual) -->
+    <div style="background: linear-gradient(to bottom, #3A3A3C, #2C2C2E); height: 28px; display: flex; align-items: center; padding: 0 10px;">
+      <span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: #FF605C; margin-right: 6px;"></span>
+      <span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: #FFBD44; margin-right: 6px;"></span>
+      <span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: #00CA4E;"></span>
+      <span style="color: #aaa; font-size: 12px; margin-left: 20px;">welcomeScript.js</span>
+    </div>
+<!-- Code block -->
+<pre style="text-align: left; padding: 20px; margin: 0; font-family: 'SF Mono', 'Menlo', 'Monaco', 'Courier New', monospace; font-size: 16px; line-height: 1.5;">
+<span style="color: #FF7AB2;">while</span> (<span style="color: #A7D4FF;">!success</span>) {
+<span style="color: #79CBFF;">codeDreams</span>();
+<span style="color: #79CBFF;">buildProjects</span>();
+<span style="color: #79CBFF;">learnNewSkills</span>();
+<span style="color: #79CBFF;">drinkCoffee</span>();
+<span style="color: #7A7A7A;">// No giving up!</span>
 }
-  </pre>
-</div>
+</pre>
 
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
 
