@@ -9,9 +9,9 @@
 
 
 <!-- QUOTE -->
-<h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=4000&pause=1500&color=F75C2E&center=true&vCenter=true&width=1000&lines=The+only+way+to+do+great+work+is+to+love+what+you+do.;—+Steve+Jobs" alt="Steve Jobs Quote" />
-</h2>
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=FF6F61&center=true&vCenter=true&repeat=true&width=700&lines=“The+only+way+to+do+great+work+is+to+love+what+you+do.”+—+Steve+Jobs" alt="Steve Jobs Quote" />
+</h3>
 <!-- CUSTOM CODE ANIMATION -->
 <div align="center">
 
