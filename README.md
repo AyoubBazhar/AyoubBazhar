@@ -15,12 +15,11 @@
 <!-- CUSTOM CODE ANIMATION -->
 <!-- Apple-style JS code image instead of text -->
 <!-- HTML version -->
-<div align="center">
-  <img src="Snippet.png" alt="JavaScript Life Loop" width="200" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
-</div>
 
 
-
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider">
+</p>
 
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
 
