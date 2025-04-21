@@ -14,7 +14,7 @@
 <!-- Animated social media badges -->
 <p align="center">
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://linkedin.com/in/ayoub-bazhar"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ayoub-bazhar-0097a624a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://yourportfolio.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/Location-Nador,%20Morocco-green?style=for-the-badge" alt="Location">
 </p>
@@ -166,12 +166,12 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&color=blueviolet&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AyoubBazhar&color=blueviolet&style=flat-square" alt="Profile Views" />
 </p>
 
 <!-- Animated trophies -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yourusername&theme=onedark&row=1&column=6" alt="GitHub Trophy" />
+  <img src="https://github-profile-trophy.vercel.app/?username=AyoubBazhar&theme=onedark&row=1&column=6" alt="GitHub Trophy" />
 </p>
 
 <!-- Animated snake contribution graph -->
