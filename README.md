@@ -6,26 +6,8 @@
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2000&pause=1000&color=2E9EF7&center=true&vCenter=true&random=false&width=600&lines=Hello+World!+%F0%9F%8C%8D;I'm+BAZHAR+Ayoub;Software+Engineering+Student;Full+Stack+Developer;Problem+Solver;Welcome+to+my+Digital+Garden!" alt="Typing SVG" />
 </h1>
-<!-- ANIMATED BADGES -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Age-23-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Engineering-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/From-Nador,%20Morocco-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Lives-Oujda,%20Morocco-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Languages-English%20%26%20Arabic%20%26%20French-blue?style=for-the-badge" />
-</p>
-<!-- SOCIAL BADGES -->
-<p align="center">
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/ayoub-bazhar">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://yourportfolio.com/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+
+
 <!-- QUOTE -->
 <p align="center">
   <i>"The only way to do great work is to love what you do." — Steve Jobs</i>
@@ -40,16 +22,7 @@ javascriptwhile (!success) {
   // No giving up!
 }
 </div>
-<!-- 3D CONTRIBUTION CALENDAR -->
-<div align="center">
-  <a href="https://github.com/AyoubBazhar">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AyoubBazhar&theme=radical" alt="GitHub Stats Summary"/>
-  </a>
-</div>
-<!-- ANIMATED DIVIDER -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider">
-</p>
+
 <!-- helooooooooooooooooooooooooooooooooooooooooooooooooooo-->
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Hi+there!+👋;I'm+BAZHAR+Ayoub;Welcome+to+my+GitHub!" alt="Typing SVG" />
