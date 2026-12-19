@@ -38,15 +38,6 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider">
 </p>
 
-<h2 align="center">🎓 Education</h2>
-
-- **Master's Degree - Computer Engineering** (2020 - 2025)  
-  École des Hautes Études d'Ingénierie, Oujda, Morocco
-- **Specialized Technician Degree in Computer Development** (2018 - 2020)  
-  Institut Spécialisé en Technologie Appliquée, Nador, Morocco
-- **Baccalaureate - Sciences** (2017 - 2018)  
-  Nador, Morocco
-
 <!-- Animated divider -->
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider">
